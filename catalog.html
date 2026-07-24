@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gandh Essence by S3 - Haute Parfumerie and luxury fragrances product catalog. Discover our premium car hanging perfumes and Extrait de Parfums.">
+    <title>GANDH ESSENCE BY S3 | Luxury Fragrance Catalog</title>
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --color-bg-dark: #0A0A0A;
+            --color-bg-light: #FAF9F6;
+            --color-bg-card: #151515;
+            --color-gold: #D4AF37;
+            --color-gold-light: #F3E5AB;
+            --color-text-light: #FAF9F6;
+            --color-text-muted: #8E8E93;
+            --font-heading: 'Cormorant Garamond', serif;
+            --font-body: 'Inter', sans-serif;
+            --transition-spring: all 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--color-bg-dark);
+            color: var(--color-text-light);
+            font-family: var(--font-body);
+            padding: 4rem 2rem;
+            min-height: 100vh;
+            background-image: radial-gradient(circle at top right, rgba(212, 175, 55, 0.05) 0%, transparent 60%);
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background-color: #121212;
+            padding: 4rem;
+            border-radius: 20px;
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            box-shadow: 0 30px 60px rgba(0,0,0,0.8);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 5rem;
+            position: relative;
+        }
+
+        .header h1 {
+            font-family: var(--font-heading);
+            font-size: 3rem;
+            color: var(--color-gold);
+            font-weight: 300;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            line-height: 1.1;
+        }
+
+        .header h1 span {
+            font-weight: 600;
+        }
+
+        .header .byline {
+            font-size: 0.8rem;
+            letter-spacing: 0.4em;
+            text-transform: uppercase;
+            color: var(--color-text-muted);
+            margin-top: 0.5rem;
+            font-weight: 400;
+        }
+
+        .header p.tagline {
+            font-family: var(--font-heading);
+            font-style: italic;
+            font-size: 1.2rem;
+            color: var(--color-gold-light);
+            margin-top: 1.5rem;
+            letter-spacing: 0.1em;
+            opacity: 0.85;
+        }
+
+        .badge {
+            display: inline-block;
+            border: 1px solid var(--color-gold);
+            background: rgba(212, 175, 55, 0.05);
+            color: var(--color-gold);
+            padding: 0.5rem 2rem;
+            border-radius: 30px;
+            font-size: 0.75rem;
+            font-weight: 500;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            margin-top: 1.5rem;
+        }
+
+        .gold-divider {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 3rem 0;
+        }
+
+        .gold-divider::before,
+        .gold-divider::after {
+            content: "";
+            flex: 1;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--color-gold), transparent);
+            max-width: 150px;
+        }
+
+        .gold-divider::before { margin-right: 1.5rem; }
+        .gold-divider::after { margin-left: 1.5rem; }
+
+        .gold-diamond {
+            width: 6px;
+            height: 6px;
+            background-color: var(--color-gold);
+            transform: rotate(45deg);
+        }
+
+        /* Category Sections */
+        .category-section {
+            margin-bottom: 6rem;
+        }
+
+        .category-title {
+            font-family: var(--font-heading);
+            font-size: 2.2rem;
+            color: var(--color-gold);
+            border-left: 2px solid var(--color-gold);
+            padding-left: 1.5rem;
+            margin-bottom: 3rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            font-weight: 300;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .product-card {
+            background-color: var(--color-bg-card);
+            border: 1px solid rgba(212, 175, 55, 0.08);
+            border-radius: 16px;
+            overflow: hidden;
+            transition: var(--transition-spring);
+            text-align: center;
+            padding: 1.5rem 1.5rem 2rem;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(212, 175, 55, 0.3);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+        }
+
+        .product-image-box {
+            width: 100%;
+            height: 220px;
+            background: radial-gradient(circle, rgba(30, 30, 30, 0.4) 0%, rgba(15, 15, 15, 0.8) 100%);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.02);
+            position: relative;
+        }
+
+        .product-image-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition-spring);
+        }
+
+        .product-card:hover .product-image-box img {
+            transform: scale(1.04);
+        }
+
+        .product-jewel-glow {
+            position: absolute;
+            bottom: -80px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            opacity: 0.1;
+            filter: blur(35px);
+            pointer-events: none;
+            transition: var(--transition-spring);
+        }
+
+        .product-card:hover .product-jewel-glow {
+            opacity: 0.18;
+        }
+
+        .product-name {
+            font-family: var(--font-heading);
+            font-size: 1.4rem;
+            font-weight: 400;
+            color: var(--color-text-light);
+            margin: 1.5rem 0 0.5rem;
+            line-height: 1.3;
+            min-height: 52px;
+            letter-spacing: 0.03em;
+        }
+
+        .product-name .inspired {
+            display: block;
+            font-family: var(--font-body);
+            font-weight: 300;
+            font-size: 0.7rem;
+            color: var(--color-text-muted);
+            margin-top: 0.4rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+
+        .product-price {
+            font-family: var(--font-body);
+            font-size: 1.3rem;
+            color: var(--color-gold);
+            font-weight: 400;
+            margin-bottom: 1.2rem;
+            letter-spacing: 0.05em;
+        }
+
+        .product-meta {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: auto;
+            font-size: 0.65rem;
+            color: var(--color-text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+
+        .product-meta span {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 0.2rem 1rem;
+            border-radius: 20px;
+        }
+
+        .product-badge {
+            display: inline-block;
+            background: rgba(212, 175, 55, 0.05);
+            color: var(--color-gold);
+            font-size: 0.6rem;
+            padding: 0.2rem 1rem;
+            border-radius: 20px;
+            letter-spacing: 0.1em;
+            margin-top: 0.8rem;
+            border: 1px solid rgba(212, 175, 55, 0.15);
+            align-self: center;
+            text-transform: uppercase;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            margin-top: 6rem;
+            padding-top: 3rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            color: var(--color-text-muted);
+            font-size: 0.8rem;
+            letter-spacing: 0.15em;
+            line-height: 1.8;
+        }
+
+        .footer span.bullet {
+            color: var(--color-gold);
+            margin: 0 0.5rem;
+        }
+
+        .footer-logo {
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            color: var(--color-gold);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 0.5rem;
+        }
+
+        .back-home-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.8rem;
+            color: var(--color-gold);
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            border: 1px solid var(--color-gold);
+            padding: 0.8rem 2rem;
+            border-radius: 30px;
+            transition: var(--transition-spring);
+            margin-bottom: 3rem;
+            background: transparent;
+            cursor: pointer;
+        }
+
+        .back-home-btn:hover {
+            background-color: var(--color-gold);
+            color: var(--color-bg-dark);
+            transform: translateX(-5px);
+        }
+
+        @media (max-width: 768px) {
+            body { padding: 2rem 1rem; }
+            .container { padding: 2rem 1.5rem; }
+            .header h1 { font-size: 2.2rem; }
+            .product-grid { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+            .product-name { font-size: 1.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Back to Hub -->
+        <button class="back-home-btn" onclick="window.location.href='index.html'"><i class="fas fa-arrow-left"></i> Main Sanctuary</button>
+
+        <!-- ===== HEADER ===== -->
+        <div class="header">
+            <h1>GANDH <span>ESSENCE</span> S³</h1>
+            <div class="byline">by S3</div>
+            <p class="tagline">Luxury in Every Note</p>
+            <div class="badge">₹499.00 — Flat Rate Selection</div>
+            <div class="gold-divider"><div class="gold-diamond"></div></div>
+        </div>
+
+        <!-- ============================================ -->
+        <!-- CATEGORY 1: CAR HANGING PERFUME (10 ML)      -->
+        <!-- ============================================ -->
+        <div class="category-section">
+            <h2 class="category-title"><i class="fas fa-car" style="font-size: 1.5rem; margin-right: 0.8rem;"></i> Car Hanging Perfume — 10 ml</h2>
+            <div class="product-grid">
+
+                <!-- 1. Pistéra (Image 1) -->
+                <div class="product-card">
+                    <div class="product-image-box">
+                        <img src="pistera_10ml.jpg" alt="Pistéra Car Hanging">
+                    </div>
+                    <div class="product-jewel-glow" style="background: radial-gradient(circle, var(--color-gold) 0%, transparent 70%);"></div>
+                    <div class="product-name">
+                        PISTÉRA
+                        <span class="inspired">Inspired by Pistachio DS & Durga</span>
+                    </div>
+                    <div class="product-price">₹499.00</div>
+                    <div class="product-meta">
+                        <span>10 ml</span>
+                        <span>Car Hanging</span>
+                    </div>
+                    <div class="product-badge">GOURMAND</div>
+                </div>
+
+                <!-- 2. Deep Ocean (Image 3) -->
+                <div class="product-card">
+                    <div class="product-image-box">
+                        <img src="deep_ocean_10ml.jpg" alt="Deep Ocean Car Hanging">
+                    </div>
+                    <div class="product-jewel-glow" style="background: radial-gradient(circle, var(--jewel-woody) 0%, transparent 70%);"></div>
+                    <div class="product-name">
+                        DEEP OCEAN
+                        <span class="inspired">Inspired by Ocean Minerals</span>
+                    </div>
+                    <div class="product-price">₹499.00</div>
+                    <div class="product-meta">
+                        <span>10 ml</span>
+                        <span>Car Hanging</span>
+                    </div>
+                    <div class="product-badge">AQUATIC</div>
+                </div>
+
+                <!-- 3. Jo Malone Wood Sage (Car Hanging) -->
+                <div class="product-card">
+                    <div class="product-image-box">
+                        <img src="woody.jpg" alt="Wood Sage & Sea Salt" style="filter: brightness(0.85);">
+                    </div>
+                    <div class="product-jewel-glow" style="background: radial-gradient(circle, var(--color-gold) 0%, transparent 70%);"></div>
+                    <div class="product-name">
+                        WOOD SAGE & SEA SALT
+                        <span class="inspired">Inspired by Jo Malone</span>
+                    </div>
+                    <div class="product-price">₹499.00</div>
+                    <div class="product-meta">
+                        <span>10 ml</span>
+                        <span>Car Hanging</span>
+                    </div>
+                    <div class="product-badge">OIL BASED</div>
+                </div>
+
+                <!-- 4. Pistachio Eclair (Car Hanging) -->
+                <div class="product-card">
+                    <div class="product-image-box">
+                        <img src="oriental.jpg" alt="Pistachio Eclair" style="filter: brightness(0.85);">
+                    </div>
+                    <div class="product-jewel-glow" style="background: radial-gradient(circle, var(--jewel-citrus) 0%, transparent 70%);"></div>
+                    <div class="product-name">
+                        PISTACHIO ECLAIR
+                        <span class="inspired">Inspired by Pistachio</span>
+                    </div>
+                    <div class="product-price">₹499.00</div>
+                    <div class="product-meta">
+                        <span>10 ml</span>
+                        <span>Car Hanging</span>
+                    </div>
+                    <div class="product-badge">GOURMAND</div>
+                </div>
+
+                <!-- 5. Jo Malone English Pear (Car Hanging) -->
+                <div class="product-card">
+                    <div class="product-image-box">
+                        <img src="floral.jpg" alt="English Pear & Freesia" style="filter: brightness(0.85);">
+                    </div>
+                    <div class="product-jewel-glow" style="background: radial-gradient(circle, var(--jewel-floral) 0%, transparent 70%);"></div>
+                    <div class="product-name">
+                        ENGLISH PEAR & FREESIA
+                        <span class="inspired">Inspired by Jo Malone</span>
+                    </div>
+                    <div class="product-price">₹499.00</div>
+                    <div class="product-meta">
+                        <span>10 ml</span>
+                        <span>Car Hanging</span>
+                    </div>
+                    <div class="product-badge">FLORAL</div>
+                </div>
+
+                <!-- 6. Burberry Her (Car Hanging) -->
+                <div class="product-card">
+                    <div class="product-image-box">
+                        <img src="floral.jpg" alt="Burberry Her" style="filter: brightness(0.7) contrast(1.1);">
+                    </div>
+                    <div class="product-jewel-glow" style="background: radial-gradient(circle, var(--jewel-floral) 0%, transparent 70%);"></div>
+                    <div class="product-name">
+                        BURBERRY HER
+                        <span class="inspired">Inspired by Burberry</span>
+                    </div>
+                    <div class="product-price">₹499.00</div>
+                    <div class="product-meta">
+                        <span>10 ml</span>
+                        <span>Car Hanging</span>
+                    </div>
+                    <div class="product-badge">FRUITY</div>
+                </div>
+
+                <!-- 7. Zesty Citrus (Car Hanging) -->
+                <div class="product-card">
+                    <div class="product-image-box">
+                        <img src="fresh.jpg" alt="Zesty Citrus" style="filter: brightness(0.85);">
+                    </div>
+                    <div class="product-jewel-glow" style="background: radial-gradient(circle, var(--jewel-fresh) 0%, transparent 70%);"></div>
+                    <div class="product-name">
+                        ZESTY CITRUS
+                        <span class="inspired">Citrus Fresh</span>
+                    </div>
+                    <div class="product-price">₹499.00</div>
+                    <div class="product-meta">
+                        <span>10 ml</span>
+                        <span>Car Hanging</span>
+                    </div>
+                    <div class="product-badge">CITRUS</div>
+                </div>
+
+                <!-- 8. Vanilla (Car Hanging) -->
+                <div class="product-card">
+                    <div class="product-image-box">
+                        <img src="oriental.jpg" alt="Vanilla" style="filter: brightness(0.7) sepia(0.2);">
+                    </div>
+                    <div class="product-jewel-glow" style="background: radial-gradient(circle, var(--jewel-citrus) 0%, transparent 70%);"></div>
+                    <div class="product-name">
+                        VANILLA
+                        <span class="inspired">Inspired by Vanilla Fragrances</span>
+                    </div>
+                    <div class="product-price">₹499.00</div>
+                    <div class="product-meta">
+                        <span>10 ml</span>
+                        <span>Car Hanging</span>
+                    </div>
+                    <div class="product-badge">WARM SWEET</div>
+                </div>
+
+                <!-- 9. White Musk (Car Hanging) -->
+                <div class="product-card">
+                    <div class="product-image-box">
+                        <img src="signature.jpg" alt="White Musk" style="filter: brightness(0.8);">
+                    </div>
+                    <div class="product-jewel-glow" style="background: radial-gradient(circle, var(--color-gold) 0%, transparent 70%);"></div>
+                    <div class="product-name">
+                        WHITE MUSK
+                        <span class="inspired">Inspired by Musk Fragrances</span>
+                    </div>
+                    <div class="product-price">₹499.00</div>
+                    <div class="product-meta">
+                        <span>10 ml</span>
+                        <span>Car Hanging</span>
+                    </div>
+                    <div class="product-badge">SENSUAL</div>
+                </div>
+
+                <!-- 10. Roseland (Car Hanging) -->
+                <div class="product-card">
+                    <div class="product-image-box">
+                        <img src="floral.jpg" alt="Roseland" style="filter: brightness(0.65) saturate(1.2);">
+                    </div>
+                    <div class="product-jewel-glow" style="background: radial-gradient(circle, var(--jewel-floral) 0%, transparent 70%);"></div>
+                    <div class="product-name">
+                        ROSELAND
+                        <span class="inspired">Inspired by LV / Sand Rose</span>
+                    </div>
+                    <div class="product-price">₹499.00</div>
+                    <div class="product-meta">
+                        <span>10 ml</span>
+                        <span>Car Hanging</span>
+                    </div>
+                    <div class="product-badge">ROSE</div>
+                </div>
+
+                <!-- 11. Aventus DNA (Car Hanging) -->
+                <div class="product-card">
+                    <div class="product-image-box">
+                        <img src="woody.jpg" alt="Aventus DNA" style="filter: brightness(0.7) contrast(1.15);">
+                    </div>
+                    <div class="product-jewel-glow" style="background: radial-gradient(circle, var(--jewel-woody) 0%, transparent 70%);"></div>
+                    <div class="product-name">
+                        AVENTUS DNA
+                        <span class="inspired">Inspired by Creed Aventus</span>
+                    </div>
+                    <div class="product-price">₹499.00</div>
+                    <div class="product-meta">
+                        <span>10 ml</span>
+                        <span>Car Hanging</span>
+                    </div>
+                    <div class="product-badge">WOODY</div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- ============================================ -->
+        <!-- CATEGORY 2: EAU DE TOILETTE / PARFUM (50 ML) -->
+        <!-- ============================================ -->
+        <div class="category-section">
+            <h2 class="category-title"><i class="fas fa-spray-can" style="font-size: 1.5rem; margin-right: 0.8rem;"></i> Eau de Toilette / Extrait de Parfum — 50 ml</h2>
+            <div class="product-grid">
+
+                <!-- 12. Wood Sage & Sea Salt EDP (Image 5) -->
+                <div class="product-card">
+                    <div class="product-image-box">
+                        <img src="wood_sage_50ml.jpg" alt="Wood Sage & Sea Salt EDP">
+                    </div>
+                    <div class="product-jewel-glow" style="background: radial-gradient(circle, var(--jewel-woody) 0%, transparent 70%);"></div>
+                    <div class="product-name">
+                        WOOD SAGE & SEA SALT
+                        <span class="inspired">Inspired by Jo Malone Wood Sage & Sea Salt</span>
+                    </div>
+                    <div class="product-price">₹499.00</div>
+                    <div class="product-meta">
+                        <span>50 ml</span>
+                        <span>EDP</span>
+                    </div>
+                    <div class="product-badge">WOODY AQUATIC</div>
+                </div>
+
+                <!-- 13. English Pear & Freesia EDP (Image 4) -->
+                <div class="product-card">
+                    <div class="product-image-box">
+                        <img src="english_pear_50ml.jpg" alt="English Pear EDP">
+                    </div>
+                    <div class="product-jewel-glow" style="background: radial-gradient(circle, var(--jewel-floral) 0%, transparent 70%);"></div>
+                    <div class="product-name">
+                        ENGLISH PEAR & FREESIA
+                        <span class="inspired">Inspired by Jo Malone English Pear & Freesia</span>
+                    </div>
+                    <div class="product-price">₹499.00</div>
+                    <div class="product-meta">
+                        <span>50 ml</span>
+                        <span>EDP</span>
+                    </div>
+                    <div class="product-badge">FLORAL</div>
+                </div>
+
+                <!-- 14. Pistachio EDP (Image 2) -->
+                <div class="product-card">
+                    <div class="product-image-box">
+                        <img src="pistachio_50ml.jpg" alt="Pistachio EDP">
+                    </div>
+                    <div class="product-jewel-glow" style="background: radial-gradient(circle, var(--jewel-citrus) 0%, transparent 70%);"></div>
+                    <div class="product-name">
+                        PISTACHIO EDP
+                        <span class="inspired">Inspired by Zara Pistachio</span>
+                    </div>
+                    <div class="product-price">₹499.00</div>
+                    <div class="product-meta">
+                        <span>50 ml</span>
+                        <span>EDP</span>
+                    </div>
+                    <div class="product-badge">GOURMAND</div>
+                </div>
+
+                <!-- 15. Dior Homme Sport -->
+                <div class="product-card">
+                    <div class="product-image-box">
+                        <img src="fresh.jpg" alt="Dior Homme Sport" style="filter: brightness(0.85);">
+                    </div>
+                    <div class="product-jewel-glow" style="background: radial-gradient(circle, var(--jewel-fresh) 0%, transparent 70%);"></div>
+                    <div class="product-name">
+                        DIOR HOMME SPORT
+                        <span class="inspired">Inspired Version of Dior</span>
+                    </div>
+                    <div class="product-price">₹499.00</div>
+                    <div class="product-meta">
+                        <span>50 ml</span>
+                        <span>EDT</span>
+                    </div>
+                    <div class="product-badge">SPORTY</div>
+                </div>
+
+                <!-- 16. Brut Original -->
+                <div class="product-card">
+                    <div class="product-image-box">
+                        <img src="woody.jpg" alt="Brut Original" style="filter: brightness(0.7) contrast(1.1);">
+                    </div>
+                    <div class="product-jewel-glow" style="background: radial-gradient(circle, var(--jewel-woody) 0%, transparent 70%);"></div>
+                    <div class="product-name">
+                        BRUT ORIGINAL
+                        <span class="inspired">Inspired Version of Brut</span>
+                    </div>
+                    <div class="product-price">₹499.00</div>
+                    <div class="product-meta">
+                        <span>50 ml</span>
+                        <span>EDT</span>
+                    </div>
+                    <div class="product-badge">TIMELESS</div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- ===== FOOTER ===== -->
+        <div class="footer">
+            <div class="footer-logo">GANDH ESSENCE BY S³</div>
+            <span>✦</span> LUXURY IN EVERY NOTE <span>✦</span><br />
+            <span style="font-size:11px; color:var(--color-text-muted);">Natural Solvent Base <span class="bullet">✦</span> Premium Perfume Oil <span class="bullet">✦</span> Alcohol Free <span class="bullet">✦</span> IFRA Safe</span>
+        </div>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gandh Essence by S3 - Maison-level French perfumery and high-end recreational fragrances crafted with rare materials. Discover your signature scent.">
+    <title>GANDH ESSENCE BY S3 | Haute Parfumerie & Luxury Fragrances</title>
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Sticky Navigation Bar -->
+    <header id="mainHeader">
+        <div class="nav-container">
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <a href="#home" class="nav-brand-container" data-section="home" style="display: flex; flex-direction: column; line-height: 1.1;">
+                <span class="nav-brand" style="font-family: var(--font-heading); font-size: 1.8rem; font-weight: 400; letter-spacing: 0.15em; color: var(--color-gold); text-transform: uppercase;">Gandh Essence</span>
+                <span class="nav-subtitle" style="font-size: 0.65rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--color-text-muted); font-family: var(--font-body); font-weight: 400; text-align: left; padding-left: 2px;">by S3</span>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul style="display: flex; gap: 2.5rem; list-style: none;">
+                    <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+                    <li><a href="#story" class="nav-link" data-section="story">Heritage</a></li>
+                    <li><a href="#shop" class="nav-link" data-section="shop">Collections</a></li>
+                    <li><a href="catalog.html" style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.15em; font-weight: 400; opacity: 0.7; padding: 0.5rem 0; color: inherit; transition: var(--transition-fast);" onmouseover="this.style.opacity=1; this.style.color='var(--color-gold)';" onmouseout="this.style.opacity=0.7; this.style.color='inherit';">Catalog</a></li>
+                    <li><a href="#quiz" class="nav-link" data-section="quiz">Scent Quiz</a></li>
+                    <li><a href="#blog" class="nav-link" data-section="blog">Editorial</a></li>
+                    <li><a href="#boutique" class="nav-link" data-section="boutique">Concierge</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="cart-icon-btn" id="cartIconBtn" aria-label="Open Cart Selection Drawer">
+                    <i class="fas fa-shopping-bag" style="font-size: 1.15rem;"></i>
+                    <span class="cart-badge" id="cartBadge" style="display: none;">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Shell -->
+    <main>
+
+        <!-- Homepage Hero Section -->
+        <section id="home" class="hero section-dark">
+            <div class="hero-overlay"></div>
+            <div class="hero-container">
+                <div class="hero-content">
+                    <span class="hero-subtitle">Signature Creation</span>
+                    <h1 class="hero-title" style="line-height: 0.95; margin-bottom: 0.5rem;">Gandh<br><span class="gold-text">Essence</span></h1>
+                    <span class="hero-byline" style="font-size: 0.8rem; letter-spacing: 0.4em; text-transform: uppercase; color: var(--color-gold); display: block; margin-bottom: 2rem; font-family: var(--font-body); font-weight: 500;">by S3</span>
+                    <p class="hero-description">"A whisper of Italian bergamot unfolding into warm amber and sandalwood."</p>
+                    <div style="display: flex; gap: 1.5rem; margin-top: 1rem;">
+                        <button class="btn-solid-gold view-details-btn" data-id="or-signature">Discover Scent</button>
+                        <button class="btn-gold" onclick="addToCart('or-signature', 1); openCartDrawer();">Select — ₹19,500</button>
+                    </div>
+                </div>
+                <div class="hero-image-container">
+                    <img src="signature.jpg" alt="Gandh Essence Signature Fragrance" class="hero-img">
+                    <div class="hero-bg-accent"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Brand Story Teaser -->
+        <section id="teaser" class="brand-teaser section-light" style="min-height: auto;">
+            <div class="teaser-container fade-in-up-trigger">
+                <div class="gold-divider"><div class="gold-diamond"></div></div>
+                <h2 class="teaser-title">Maison Gandh Essence</h2>
+                <p class="teaser-text">
+                    Born in Grasse, the spiritual sanctuary of modern perfumery, Gandh Essence represents the pinnacle of sensory artisanship. We merge traditional slow-distillation techniques with contemporary olfactory minimalism to extract pure, raw emotions in liquid form. Every bottle is a hand-numbered testament to timeless exclusivity.
+                </p>
+                <div class="gold-divider"><div class="gold-diamond"></div></div>
+            </div>
+        </section>
+
+        <!-- Our Story / Heritage Section -->
+        <section id="story" class="section-dark">
+            <div class="heritage-container">
+                <div class="heritage-img-wrapper slide-in-left-trigger">
+                    <img src="signature.jpg" alt="Perfumer blending botanicals in laboratory" class="heritage-img" style="filter: brightness(0.7) sepia(0.2);">
+                </div>
+                <div class="heritage-content slide-in-right-trigger">
+                    <span class="heritage-label">Our Heritage</span>
+                    <h2 class="heritage-title">The Art of Extraction</h2>
+                    <p class="heritage-text">
+                        For centuries, the extraction of aromatic oils has been a sacred dance between science and poetry. At L'Élixir d'Or, our botanicals are harvested at dawn—the precise moment when jasmines hold their richest oils and citrus rinds contain their brightest zests.
+                    </p>
+                    <p class="heritage-text">
+                        Our master perfumers reject synthetic short-cuts. We utilize historic enfleurage and custom steam distillation methods, allowing the raw ingredients to mature for twelve months in dark French oak casks. This patience yields a deeper longevity and an intimate, skin-level sillage that tells a story unique to the wearer.
+                    </p>
+                    <div>
+                        <button class="btn-gold" onclick="showSection('shop')">Explore Shop</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Shop / Collections Section -->
+        <section id="shop" class="section-dark">
+            <div class="shop-container">
+                <div class="shop-header fade-in-up-trigger">
+                    <h2 class="shop-title">The Olfactory Collections</h2>
+                    <p class="gold-text" style="font-family: var(--font-heading); font-style: italic; font-size: 1.2rem;">Organized by Scent Family & Gender-Neutral Lines</p>
+                    <ul class="shop-filters">
+                        <li><button class="filter-btn active" data-filter="all">All Scents</button></li>
+                        <li><button class="filter-btn" data-filter="floral">Floral</button></li>
+                        <li><button class="filter-btn" data-filter="woody">Woody</button></li>
+                        <li><button class="filter-btn" data-filter="oriental">Oriental</button></li>
+                        <li><button class="filter-btn" data-filter="citrus">Fresh / Citrus</button></li>
+                    </ul>
+                </div>
+                <!-- Interactive Product Grid -->
+                <div class="product-grid" id="productGrid">
+                    <!-- Javascript renders products dynamically -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Detail Page Section -->
+        <section id="product" class="section-dark" style="display: none;">
+            <div class="product-detail-container">
+                
+                <div class="product-detail-images">
+                    <div class="detail-thumbnails" id="detailThumbnails">
+                        <!-- Rendered by JS -->
+                    </div>
+                    <div class="detail-main-img-wrapper">
+                        <img src="" alt="" id="detailMainImg" class="detail-main-img">
+                    </div>
+                </div>
+
+                <div class="product-detail-info">
+                    <div>
+                        <span class="detail-tagline" id="detailTagline">Tagline</span>
+                        <h2 class="detail-title" id="detailTitle">Product Name</h2>
+                        <span class="detail-price" id="detailPrice">$0.00</span>
+                    </div>
+
+                    <p class="detail-desc" id="detailDesc">Description</p>
+
+                    <!-- Interactive Scent Notes Pyramid -->
+                    <div class="notes-pyramid">
+                        <div class="pyramid-level">
+                            <span class="pyramid-label">Top Notes</span>
+                            <div class="pyramid-content" id="topNotesContainer">
+                                <!-- Rendered by JS -->
+                            </div>
+                        </div>
+                        <div class="pyramid-level">
+                            <span class="pyramid-label">Heart Notes</span>
+                            <div class="pyramid-content" id="heartNotesContainer">
+                                <!-- Rendered by JS -->
+                            </div>
+                        </div>
+                        <div class="pyramid-level">
+                            <span class="pyramid-label">Base Notes</span>
+                            <div class="pyramid-content" id="baseNotesContainer">
+                                <!-- Rendered by JS -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Metrics (Longevity & Sillage) -->
+                    <div class="perfume-metrics">
+                        <div class="metric-item">
+                            <div class="metric-header">
+                                <span>Longevity</span>
+                                <span id="longevityText">8h+</span>
+                            </div>
+                            <div class="metric-bar">
+                                <div class="metric-fill" id="longevityFill"></div>
+                            </div>
+                        </div>
+                        <div class="metric-item">
+                            <div class="metric-header">
+                                <span>Sillage</span>
+                                <span id="sillageText">Moderate</span>
+                            </div>
+                            <div class="metric-bar">
+                                <div class="metric-fill" id="sillageFill"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div style="display: flex; gap: 1.5rem; margin-top: 1rem;">
+                        <button class="btn-solid-gold" id="detailAddToCartBtn">Add to Selection</button>
+                        <button class="btn-gold" onclick="showSection('shop')">Back to Gallery</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Scent Quiz ('Find Your Signature Scent') -->
+        <section id="quiz" class="section-dark">
+            <div class="quiz-container fade-in-up-trigger">
+                
+                <!-- Quiz Intro State -->
+                <div class="quiz-intro" id="quizIntro">
+                    <span class="quiz-subtitle">Bespoke Olfactory Guidance</span>
+                    <h2 class="quiz-title">Find Your Signature Scent</h2>
+                    <p class="quiz-desc">
+                        Fragrance is a silent language, conveying memories, impulses, and aura. Allow our olfactory guide to analyze your sensory preferences and discover the creation that harmonizes best with your soul.
+                    </p>
+                    <button class="btn-gold" id="quizStartBtn">Begin Journey</button>
+                </div>
+
+                <!-- Active Quiz State -->
+                <div class="quiz-step" id="quizActive">
+                    <div class="quiz-progress-bar">
+                        <div class="quiz-progress-fill" id="quizProgressFill"></div>
+                    </div>
+                    <h3 class="quiz-question" id="quizQuestion">Question Text</h3>
+                    <div class="quiz-options" id="quizOptions">
+                        <!-- Options Rendered Dynamically -->
+                    </div>
+                </div>
+
+                <!-- Quiz Results State -->
+                <div class="quiz-result" id="quizResult">
+                    <span class="quiz-subtitle" id="quizResultLabel">Your recommended scent family</span>
+                    <h2 class="quiz-title" id="quizResultName">Product Recommendation</h2>
+                    <p class="quiz-desc" id="quizResultDesc" style="max-width: 600px; margin: 0 auto 2rem;">Result description text.</p>
+                    <img src="" alt="" id="quizResultImg" class="quiz-result-img">
+                    <div>
+                        <button class="btn-solid-gold" id="quizResultAction">Reveal Scent details</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Editorial / Blog Section -->
+        <section id="blog" class="section-light">
+            <div class="editorial-container">
+                <div style="text-align: center; margin-bottom: 4rem;">
+                    <span class="heritage-label">The Art of Fragrance</span>
+                    <h2 class="teaser-title" style="margin-top: 1rem;">Olfactory Editorials</h2>
+                </div>
+
+                <div class="editorial-grid">
+                    
+                    <article class="editorial-card fade-in-up-trigger">
+                        <div class="editorial-img-wrapper">
+                            <img src="floral.jpg" alt="Dried rosebuds and warm spices on rustic linen table" class="editorial-img">
+                        </div>
+                        <div class="editorial-meta">
+                            <span>Olfactory Guide</span>
+                            <span>5 Min Read</span>
+                        </div>
+                        <h3 class="editorial-title">The Alchemy of Layering</h3>
+                        <p class="editorial-excerpt">
+                            Learn the quiet luxury of combining woody base notes with delicate florals to create a sillage uniquely custom-tailored to your body chemistry.
+                        </p>
+                        <a href="#blog" class="editorial-more" onclick="showNotification('Our editorial is reserved for club subscribers. Register below for full access.');">Read Essay</a>
+                    </article>
+
+                    <article class="editorial-card fade-in-up-trigger" style="transition-delay: 0.1s;">
+                        <div class="editorial-img-wrapper">
+                            <img src="woody.jpg" alt="Rich moss growing on damp forest trees" class="editorial-img">
+                        </div>
+                        <div class="editorial-meta">
+                            <span>Ingredient Spotlight</span>
+                            <span>8 Min Read</span>
+                        </div>
+                        <h3 class="editorial-title">Atlas Cedar: Sacred Timber</h3>
+                        <p class="editorial-excerpt">
+                            We venture into the high peaks of the Atlas Mountains to uncover the slow harvesting processes of the sacred wood forming our signature cedar scents.
+                        </p>
+                        <a href="#blog" class="editorial-more" onclick="showNotification('Our editorial is reserved for club subscribers. Register below for full access.');">Read Essay</a>
+                    </article>
+
+                    <article class="editorial-card fade-in-up-trigger" style="transition-delay: 0.2s;">
+                        <div class="editorial-img-wrapper">
+                            <img src="oriental.jpg" alt="Rich amber oils and warm resin crystals in bowl" class="editorial-img">
+                        </div>
+                        <div class="editorial-meta">
+                            <span>Heritage Craft</span>
+                            <span>6 Min Read</span>
+                        </div>
+                        <h3 class="editorial-title">The Art of Slow Distillation</h3>
+                        <p class="editorial-excerpt">
+                            Discover why our steam-distillation casks are custom-carved from vintage French oak trees and why aging essential oils creates unmatched sensory depth.
+                        </p>
+                        <a href="#blog" class="editorial-more" onclick="showNotification('Our editorial is reserved for club subscribers. Register below for full access.');">Read Essay</a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Boutique Locator & Contact Section -->
+        <section id="boutique" class="section-dark">
+            <div class="contact-container">
+                
+                <!-- Boutique Locator -->
+                <div class="locator-wrapper slide-in-left-trigger">
+                    <span class="heritage-label">Global Presence</span>
+                    <h2 class="shop-title" style="text-align: left;">Boutique Locator</h2>
+                    <p style="color: var(--color-text-muted); font-size: 0.9rem;">
+                        Visit our private fragrance rooms and experience bespoke olfactory guidance firsthand.
+                    </p>
+                    
+                    <div class="locator-search-box">
+                        <i class="fas fa-search gold-text" style="align-self: center; margin-right: 1rem; opacity: 0.7;"></i>
+                        <input type="text" class="locator-input" id="locatorSearchInput" placeholder="Search by city (e.g. Paris, Tokyo, Milan)">
+                    </div>
+
+                    <div class="locator-list" id="locatorList">
+                        <!-- Rendered by JS -->
+                    </div>
+                </div>
+
+                <!-- Bespoke Form -->
+                <div class="contact-form-wrapper slide-in-right-trigger" style="transition-delay: 0.15s;">
+                    <span class="heritage-label">Bespoke Inquiries</span>
+                    <h2 class="shop-title" style="text-align: left;">Concierge Lounge</h2>
+                    <p style="color: var(--color-text-muted); font-size: 0.9rem;">
+                        Request a private boutique consultation, reserve custom formulations, or contact our olfactory customer care specialists.
+                    </p>
+
+                    <form class="newsletter-form" id="contactForm" style="margin-top: 1.5rem; gap: 1.8rem;">
+                        <div class="form-group">
+                            <label class="form-label" for="contactName">Your Name</label>
+                            <input type="text" id="contactName" class="form-input" required placeholder="Jean Laurent">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="contactEmail">Your Email</label>
+                            <input type="email" id="contactEmail" class="form-input" required placeholder="laurent@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="contactMessage">Inquiry details</label>
+                            <textarea id="contactMessage" class="form-input" required placeholder="Describe your olfactory requirements or boutique scheduling request..."></textarea>
+                        </div>
+                        <div>
+                            <button type="submit" class="btn-solid-gold">Send Request</button>
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Slide-out Shopping Cart Drawer -->
+    <div class="cart-drawer-overlay" id="cartDrawerOverlay">
+        <div class="cart-drawer">
+            <div class="cart-header">
+                <h3>Your Selection Chest</h3>
+                <button class="close-cart-btn" id="closeCartBtn" aria-label="Close Shopping Drawer">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <div class="cart-items-container" id="cartItemsContainer">
+                <!-- Javascript will populate -->
+            </div>
+            
+            <div class="cart-footer">
+                <div class="cart-total-row">
+                    <span>Subtotal</span>
+                    <span id="cartSubtotal">$0.00</span>
+                </div>
+                <p style="font-size: 0.75rem; color: var(--color-text-muted); font-style: italic;">
+                    Concierge shipping and exquisite custom packaging are complimentary.
+                </p>
+                <button class="btn-solid-gold" id="checkoutBtn" style="width: 100%;">Finalize Selection</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Newsletter & Footer Area -->
+    <footer>
+        <div class="footer-container">
+            
+            <div class="footer-column">
+                <div style="display: flex; flex-direction: column; line-height: 1.1; margin-bottom: 1rem;">
+                    <span class="footer-brand" style="font-family: var(--font-heading); font-size: 2rem; color: var(--color-gold); letter-spacing: 0.1em; text-transform: uppercase;">Gandh Essence</span>
+                    <span style="font-size: 0.75rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--color-gold); font-family: var(--font-body); font-weight: 500;">by S3</span>
+                </div>
+                <p class="footer-desc">
+                    Haute Parfumerie and luxury recreational fragrances crafted in Grasse. Bringing sensory poetry to skin, crafting memories that never fade.
+                </p>
+                <div style="display: flex; gap: 1.5rem; font-size: 1.1rem; color: var(--color-gold);">
+                    <a href="#" aria-label="Instagram Account"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Pinterest Account"><i class="fab fa-pinterest"></i></a>
+                    <a href="#" aria-label="Facebook Page"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h4 class="footer-title">Navigation</h4>
+                <ul class="footer-links">
+                    <li><a href="#home" onclick="showSection('home');">Olfactory Collections</a></li>
+                    <li><a href="#story" onclick="showSection('story');">Our Heritage</a></li>
+                    <li><a href="#quiz" onclick="showSection('quiz');">Find Your Signature</a></li>
+                    <li><a href="#blog" onclick="showSection('blog');">Art of Fragrance Essays</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4 class="footer-title">Concierge & Boutique</h4>
+                <ul class="footer-links">
+                    <li><a href="#boutique" onclick="showSection('boutique');">Boutique Appointments</a></li>
+                    <li><a href="#boutique" onclick="showSection('boutique');">Bespoke formulations</a></li>
+                    <li><a href="#" onclick="showNotification('Shipping details: Worldwide priority shipping via DHL concierge.');">Concierge Shipping</a></li>
+                    <li><a href="#" onclick="showNotification('Contact phone: Call our boutique hotline at +33 1 42 68 53 00.');">Olfactory Care Hotline</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4 class="footer-title">Privilege Club</h4>
+                <p class="footer-desc" style="font-size: 0.8rem;">
+                    Join to receive early boutique access to limited-edition extraits de parfum, scent release previews, and Grasse harvesting updates.
+                </p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <div class="newsletter-input-wrap">
+                        <input type="email" class="newsletter-input" required placeholder="Enter your email address" aria-label="Newsletter email address">
+                        <button type="submit" class="newsletter-submit">Join Club</button>
+                    </div>
+                </form>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <span>&copy; 2026 Gandh Essence by S3. All Rights Reserved.</span>
+            <div style="display: flex; gap: 2rem;">
+                <a href="#" onclick="showNotification('Privacy policy is reserved under Gandh Essence standard GDPR policies.');">Privacy Policy</a>
+                <a href="#" onclick="showNotification('Terms of boutique service are under Paris commercial courts jurisdiction.');">Terms of Sale</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Core Logic Script -->
+    <script src="app.js"></script>
+</body>
+</html>
